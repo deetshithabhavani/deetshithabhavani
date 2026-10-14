@@ -1,133 +1,60 @@
-<div align="center">
-Show Image
-Show Image
-Show Image
-</div>
+# 👋 Hey, I'm Deetshitha Sukumar!
 
-🧑‍💻 About Me
-<img align="right" width="360" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
-pythonclass Deetshitha:
-    name       = "Deetshitha Sukumar"
-    location   = "Vellore, Tamil Nadu 🇮🇳"
-    degree     = "BCA @ VIT University (2027)"
-    email      = "deetshithabhavani123@gmail.com"
+### 💻 BCA Student | Python Developer | AI & Data Science Enthusiast
 
-    stack      = ["Python", "Flask", "HTML/CSS",
-                  "Figma", "Java", "C++"]
+I'm a BCA student at VIT who enjoys building practical projects, exploring AI, and learning how technology can solve real-world problems.
 
-    learning   = ["Machine Learning", "Data Science",
-                  "Advanced Flask", "UI/UX Design"]
+- 🔭 **Working on:** AI-powered applications and data analysis projects
+- 🌱 **Learning:** Machine Learning, Data Science, and Flask
+- 🧠 **Interests:** Python, Artificial Intelligence, and Web Development
+- 🎯 **Goal:** Build meaningful projects and grow as a developer
+- 💡 **Motto:** Build. Learn. Grow. Repeat. 🚀
 
-    funFact    = "I debug code faster than I debug life 😄"
+---
 
-    def motto(self):
-        return "Build. Learn. Grow. Repeat. 🚀"
-<br clear="right"/>
+## 🛠️ Tech Stack
 
-🛠️ Tech Stack
-Languages
-Show Image
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-Show Image
+## 🚀 Featured Projects
 
-Show Image
+### 🧠 AI Study Planner
+A project focused on helping students organize study goals and manage their learning more effectively.
 
-Show Image
+### 🔍 DataDetectives
+An upcoming data analysis project focused on discovering patterns and identifying anomalies in datasets.
 
-Show Image
-Frameworks & Tools
-Show Image
+### 💌 Apology Generator
+A creative application designed to generate personalized apology messages for different situations.
 
-Show Image
+> Explore my repositories to see my projects and development journey.
 
-Show Image
+## 📚 Currently Learning
 
-Show Image
+- Machine Learning and AI
+- Data Analysis and visualization
+- Flask and backend development
+- Problem-solving with Python
 
-Show Image
+## 📊 GitHub Stats
 
-Show Image
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=deetshithabhavani&show_icons=true&theme=tokyonight&hide_border=true)
 
-Show Image
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=deetshithabhavani&layout=compact&theme=tokyonight&hide_border=true)
 
-📊 GitHub Stats
-<div align="center">
-<a href="https://github.com/deetshithabhavani">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deetshithabhavani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10"/>
-</a>
-<a href="https://github.com/deetshithabhavani">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deetshithabhavani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10"/>
-</a>
-</div>
+## 🌐 Let's Connect
 
-🔥 Streak
-<div align="center">
-Show Image
-</div>
+📌 **GitHub:** [@deetshithabhavani](https://github.com/deetshithabhavani)
 
-📈 Activity Graph
-<div align="center">
-Show Image
-</div>
+🌐 **Portfolio:** [AI Study Planner](https://ai-study-planner-3oge.onrender.com)
 
-🏆 Trophies
-<div align="center">
-Show Image
-</div>
+---
 
-💼 Work Experience
-<details>
-<summary><b>🏢 Python & AI Intern — LaunchEd Global (May 2025 – Jun 2025)</b></summary>
-
-Python AI/ML Data Preprocessing Model Evaluation
-
-
-Completed structured Python and AI/ML training across 3+ hands-on mini-projects
-Worked with real-world datasets; practised data preprocessing, handling, and model evaluation
-Independently resolved complex coding challenges, improving problem-solving and analytical skills
-
-</details>
-<details>
-<summary><b>📣 Brand Executive (Campus Ambassador) — LaunchEd Global (Mar 2025)</b></summary>
-
-Digital Marketing Community Building Leadership
-
-
-Selected through a competitive national process as Brand Executive at VIT Vellore
-Drove student registrations through digital marketing campaigns and WhatsApp community outreach
-Received offer letter, certificate of appreciation, and letter of recommendation
-
-</details>
-
-🚀 Featured Projects
-<div align="center">
-ProjectStackDescription🧠 AI Study PlannerPython · Flask · SQLite · HTML/CSSFlask web app that generates personalised day-by-day study schedules using an urgency-based algorithm🎵 TuneWavePython · Flask · Chart.js · SQLiteMusic distribution dashboard for artists with real-time analytics, stream charts, and catalog management♻️ Smart E-Waste AppFigma · UI/UX DesignUI/UX prototype for scheduling e-waste pickup, device categorisation, and responsible recycling
-</div>
-
-🏅 Achievements & Certifications
-<div align="center">
-🏆AchievementDetails🐍Python with AILaunchEd Global🤖Introduction to Generative AIGoogle Skills🧠Introduction to Large Language ModelsGoogle Skills💼Technology Job SimulationDeloitte📊Data Science & AnalyticsHP🔢Basics of Data Structures & AlgorithmsSkillUp
-</div>
-
-🎓 Education
-<div align="center">
-DegreeInstitutionExpectedBachelor of Computer Applications (BCA)VIT University, VelloreJan 2027
-</div>
-
-🌱 Currently Learning
-🤖 AI/ML        → Scikit-learn, Model Training, Data Science
-🌐 Web Dev      → Advanced Flask, REST APIs, Deployment
-🎨 UI/UX        → Figma, Prototyping, User Research
-☁️ Cloud        → Render, Railway, Deployment Strategies
-
-📬 Connect With Me
-<div align="center">
-Show Image
-
-Show Image
-
-Show Image
-</div>
-
-Show Image
-
+*“Small steps every day lead to big achievements.”* ✨
